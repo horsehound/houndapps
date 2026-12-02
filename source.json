@@ -80,6 +80,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.31",
+          "buildVersion": "31",
+          "date": "2026-12-02T19:50:00Z",
+          "localizedDescription": "Add fetch-desktop update",
+          "downloadURL": "https://github.com/horsehound/fetch/releases/download/v1.0.31/Fetch.ipa",
+          "size": 575388,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.30",
           "buildVersion": "30",
           "date": "2026-12-02T19:06:23Z",
@@ -114,15 +123,6 @@
           "downloadURL": "https://github.com/horsehound/fetch/releases/download/v1.0.24/Fetch.ipa",
           "size": 545763,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.23",
-          "buildVersion": "23",
-          "date": "2026-11-18T03:25:40Z",
-          "localizedDescription": "Merge pull request #5 from horsehound/desktop-handover",
-          "downloadURL": "https://github.com/horsehound/fetch/releases/download/v1.0.23/Fetch.ipa",
-          "size": 529801,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -132,11 +132,11 @@
           "NSPhotoLibraryAddUsageDescription": "Fetch saves pictures from your other devices to your photo library."
         }
       },
-      "version": "1.0.30",
-      "versionDate": "2026-12-02T19:06:23Z",
-      "versionDescription": "Keep the policy line's id, which the desktop tests read",
-      "downloadURL": "https://github.com/horsehound/fetch/releases/download/v1.0.30/Fetch.ipa",
-      "size": 575386
+      "version": "1.0.31",
+      "versionDate": "2026-12-02T19:50:00Z",
+      "versionDescription": "Add fetch-desktop update",
+      "downloadURL": "https://github.com/horsehound/fetch/releases/download/v1.0.31/Fetch.ipa",
+      "size": 575388
     }
   ],
   "featuredApps": [
