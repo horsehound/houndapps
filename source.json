@@ -80,6 +80,24 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.30",
+          "buildVersion": "30",
+          "date": "2026-12-02T19:06:23Z",
+          "localizedDescription": "Keep the policy line's id, which the desktop tests read",
+          "downloadURL": "https://github.com/horsehound/fetch/releases/download/v1.0.30/Fetch.ipa",
+          "size": 575386,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.29",
+          "buildVersion": "29",
+          "date": "2026-12-02T18:56:34Z",
+          "localizedDescription": "Keep the policy line's id, which the desktop tests read",
+          "downloadURL": "https://github.com/horsehound/fetch/releases/download/v1.0.29/Fetch.ipa",
+          "size": 575388,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.27",
           "buildVersion": "27",
           "date": "2026-11-18T12:03:20Z",
@@ -105,24 +123,6 @@
           "downloadURL": "https://github.com/horsehound/fetch/releases/download/v1.0.23/Fetch.ipa",
           "size": 529801,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.20",
-          "buildVersion": "20",
-          "date": "2026-11-18T02:50:24Z",
-          "localizedDescription": "Merge pull request #4 from horsehound/notify-houndapps",
-          "downloadURL": "https://github.com/horsehound/fetch/releases/download/v1.0.20/Fetch.ipa",
-          "size": 529800,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.18",
-          "buildVersion": "18",
-          "date": "2026-11-18T02:22:19Z",
-          "localizedDescription": "Merge pull request #3 from horsehound/fix-hidden-unicode",
-          "downloadURL": "https://github.com/horsehound/fetch/releases/download/v1.0.18/Fetch.ipa",
-          "size": 529800,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -132,11 +132,11 @@
           "NSPhotoLibraryAddUsageDescription": "Fetch saves pictures from your other devices to your photo library."
         }
       },
-      "version": "1.0.27",
-      "versionDate": "2026-11-18T12:03:20Z",
-      "versionDescription": "Merge pull request #7 from horsehound/spaces",
-      "downloadURL": "https://github.com/horsehound/fetch/releases/download/v1.0.27/Fetch.ipa",
-      "size": 550889
+      "version": "1.0.30",
+      "versionDate": "2026-12-02T19:06:23Z",
+      "versionDescription": "Keep the policy line's id, which the desktop tests read",
+      "downloadURL": "https://github.com/horsehound/fetch/releases/download/v1.0.30/Fetch.ipa",
+      "size": 575386
     }
   ],
   "featuredApps": [
